@@ -1,0 +1,41 @@
+{
+  "parent": "bellfounders:item/fork_base",
+  "textures": {
+    "t": "minecraft:block/blue_ice",
+    "particle": "minecraft:block/blue_ice"
+  },
+  "elements": [
+    {
+      "from": [
+        6.6,
+        3,
+        6.6
+      ],
+      "to": [
+        9.4,
+        5,
+        9.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#t"
+        },
+        "south": {
+          "texture": "#t"
+        },
+        "east": {
+          "texture": "#t"
+        },
+        "west": {
+          "texture": "#t"
+        },
+        "up": {
+          "texture": "#t"
+        },
+        "down": {
+          "texture": "#t"
+        }
+      }
+    }
+  ]
+}

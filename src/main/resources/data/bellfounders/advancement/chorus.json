@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": {
+      "translate": "advancements.bellfounders.chorus"
+    },
+    "description": {
+      "translate": "advancements.bellfounders.chorus.desc"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "criteria": {
+    "bell": {
+      "trigger": "minecraft:impossible"
+    },
+    "gust": {
+      "trigger": "minecraft:impossible"
+    },
+    "frost": {
+      "trigger": "minecraft:impossible"
+    },
+    "wail": {
+      "trigger": "minecraft:impossible"
+    },
+    "storm": {
+      "trigger": "minecraft:impossible"
+    },
+    "abyss": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "bell"
+    ],
+    [
+      "gust"
+    ],
+    [
+      "frost"
+    ],
+    [
+      "wail"
+    ],
+    [
+      "storm"
+    ],
+    [
+      "abyss"
+    ]
+  ],
+  "parent": "bellfounders:tone_bell"
+}

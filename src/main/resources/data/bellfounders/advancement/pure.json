@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "bellfounders:resonator"
+    },
+    "title": {
+      "translate": "advancements.bellfounders.pure"
+    },
+    "description": {
+      "translate": "advancements.bellfounders.pure.desc"
+    },
+    "frame": "task",
+    "hidden": false
+  },
+  "criteria": {
+    "pure": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "pure"
+    ]
+  ],
+  "parent": "bellfounders:reed"
+}

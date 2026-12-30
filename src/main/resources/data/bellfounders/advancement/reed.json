@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "bellfounders:blank_reed"
+    },
+    "title": {
+      "translate": "advancements.bellfounders.reed"
+    },
+    "description": {
+      "translate": "advancements.bellfounders.reed.desc"
+    },
+    "frame": "task",
+    "hidden": false
+  },
+  "criteria": {
+    "reed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "bellfounders:blank_reed"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "reed"
+    ]
+  ],
+  "parent": "bellfounders:root"
+}

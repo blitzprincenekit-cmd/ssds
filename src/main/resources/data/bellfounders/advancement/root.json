@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancements.bellfounders.root"
+    },
+    "description": {
+      "translate": "advancements.bellfounders.root.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:amethyst_shard"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bellfounders:resonator",
+      "bellfounders:blank_reed",
+      "bellfounders:resonance_stand"
+    ]
+  }
+}

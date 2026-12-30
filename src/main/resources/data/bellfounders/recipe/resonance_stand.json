@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "C": "minecraft:copper_block",
+    "D": "minecraft:polished_deepslate"
+  },
+  "pattern": [
+    " A ",
+    " C ",
+    "DDD"
+  ],
+  "result": {
+    "id": "bellfounders:resonance_stand"
+  }
+}

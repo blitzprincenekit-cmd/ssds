@@ -1,0 +1,115 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "bellfounders:item/fork_body"
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+          {
+            "when": "bell",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/gem_bell"
+            }
+          },
+          {
+            "when": "gust",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/gem_gust"
+            }
+          },
+          {
+            "when": "frost",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/gem_frost"
+            }
+          },
+          {
+            "when": "wail",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/gem_wail"
+            }
+          },
+          {
+            "when": "storm",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/gem_storm"
+            }
+          },
+          {
+            "when": "abyss",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/gem_abyss"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:empty"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 1,
+        "cases": [
+          {
+            "when": "bell",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/over_bell"
+            }
+          },
+          {
+            "when": "gust",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/over_gust"
+            }
+          },
+          {
+            "when": "frost",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/over_frost"
+            }
+          },
+          {
+            "when": "wail",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/over_wail"
+            }
+          },
+          {
+            "when": "storm",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/over_storm"
+            }
+          },
+          {
+            "when": "abyss",
+            "model": {
+              "type": "minecraft:model",
+              "model": "bellfounders:item/over_abyss"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:empty"
+        }
+      }
+    ]
+  }
+}

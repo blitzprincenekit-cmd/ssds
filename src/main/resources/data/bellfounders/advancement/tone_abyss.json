@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "bellfounders:reed_abyss"
+    },
+    "title": {
+      "translate": "advancements.bellfounders.tone_abyss"
+    },
+    "description": {
+      "translate": "advancements.bellfounders.tone_abyss.desc"
+    },
+    "frame": "goal",
+    "hidden": true
+  },
+  "criteria": {
+    "heard": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "heard"
+    ]
+  ],
+  "parent": "bellfounders:reed"
+}

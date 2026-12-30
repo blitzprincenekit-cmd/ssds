@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bellfounders",
+  "version": "${version}",
+  "name": "Bellfounders",
+  "description": "Vanilla+: sound as a physical force.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.bellfounders.Bellfounders"
+    ],
+    "client": [
+      "dev.bellfounders.client.BellfoundersClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": ">=0.169.3"
+  }
+}
